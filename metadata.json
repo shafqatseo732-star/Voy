@@ -1,0 +1,6 @@
+{
+  "name": "VOY BOUTIQUE",
+  "description": "Luxury Women's Fashion Boutique in Muharraq, Bahrain",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
